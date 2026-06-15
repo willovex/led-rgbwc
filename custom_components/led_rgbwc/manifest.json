@@ -1,0 +1,10 @@
+{
+  "domain": "led_rgbwc",
+  "name": "LED Smart Strip",
+  "version": "1.0.0",
+  "documentation": "https://github.com/willovex/led-rgbwc",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": [],
+  "iot_class": "local_push"
+}
